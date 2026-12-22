@@ -43,7 +43,7 @@ phi=np.linspace(-np.pi, np.pi, 175)
 
 The design of the levitator used in these studies was model Mk1 from Ref. [5], which was inspired by the TinyLev levitator [6]. 
 
-This machine learning algorithm was applied for the surface tension determination of acoutsically levitated droplets containing PNIPAM microgels [7], through transfer learning.
+This machine learning algorithm was applied for the surface tension determination of acoutsically levitated droplets containing PNIPAM microgels [7], through transfer learning. You can find the data and machine learning predictions in the folder Application/PNIPAM/
 
 
 **References:**
